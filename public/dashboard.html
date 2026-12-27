@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShareSphere | Community Hub</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app-body">
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="dashboard.html"><span class="brand-mark">S</span><span>ShareSphere<small>Community Hub</small></span></a>
+    <div class="side-label">WORKSPACE</div>
+    <nav id="mainNav">
+      <button id="logoutBtn">Logout</button>
+      <button class="nav-link active" data-view="overview"><span>⌂</span> Overview</button>
+      <button class="nav-link" data-view="resources"><span>▦</span> Explore resources</button>
+      <button class="nav-link" data-view="add-resource"><span>＋</span> Share a resource</button>
+      <button class="nav-link" data-view="my-resources"><span>▤</span> My listings</button>
+      <button class="nav-link" data-view="my-requests"><span>↗</span> My requests</button>
+      <button class="nav-link" data-view="received"><span>↙</span> Received requests</button>
+      <div class="side-label nav-section-label">COMMUNITY</div>
+      <button class="nav-link" data-view="help"><span>♡</span> Help board</button>
+      <button class="nav-link" data-view="opportunities"><span>✳</span> Volunteer opportunities</button>
+      <button class="nav-link" data-view="issues"><span>⚑</span> Community issues</button>
+      <button class="nav-link" data-view="organizations"><span>▧</span> Organizations</button>
+      <button class="nav-link" data-view="notifications"><span>♧</span> Notifications <i id="notificationBadge" class="nav-badge hidden">0</i></button>
+      <button class="nav-link admin-only hidden" data-view="admin"><span>⚙</span> Admin console</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="mini-note">Small acts of sharing create stronger communities.</div><button id="logoutButton" class="logout-link">↪ Sign out</button></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="mobile-menu" id="menuButton">☰</button><div><div class="eyebrow">COMMUNITY RESOURCE NETWORK</div><div class="top-title" id="pageTitle">Overview</div></div><div class="top-user"><div class="avatar" id="avatarInitials">SS</div><div><strong id="topUserName">Member</strong><small>Community member</small></div></div></header>
+    <div id="toast" class="toast hidden" role="status"></div>
+    <section id="viewRoot" class="view-root"><div class="loading-panel">Loading your community workspace…</div></section>
+    <footer class="app-footer">ShareSphere · Share More. Waste Less. Grow Together.</footer>
+  </main>
+</div>
+<script src="js/app.js"></script>
+<script src="js/auth.js"></script>
+</body></html>
